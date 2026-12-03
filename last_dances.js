@@ -1996,6 +1996,10 @@ e = [
     caller: "Andrew Stout",
     band: "Bubblegum Society (Cecily Mills, Molly Tucker, Sam Zakon-Anderson, Abe Joyner-Meyers, Silas Hamilton, Matt Kenney)",
     masks: "optional",
+    location: "Christ Church Cambridge, 0 Garden Street, Cambridge, MA 02138",
+    notes: `
+      At a different location! Christ Church Cambridge, 0 Garden Street, Cambridge MA. 
+    `,
   },
   {
     date: "2026-12-20",
