@@ -107,9 +107,10 @@ is optional:
   blank line between paragraphs.  HTML works here too if you need it.
   If you need a literal backtick, write it as `` \` ``.
 * `location`: where the dance is, as an address, if it isn't at the
-  Cambridge Masonic Hall.  It goes in the calendar feed's location
-  field, so calendars can show a map; it isn't shown on the page, so
-  also mention the venue in `notes`.
+  Cambridge Masonic Hall.  The page shows it as "At a different
+  location:" above the dance's other details, and it goes in the
+  calendar feed's location field, so calendars can show a map.  No need
+  to also mention it in `notes`.
 * `link`: a link for the whole event, or a list of links in square
   brackets.
 
