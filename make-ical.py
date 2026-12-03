@@ -138,6 +138,18 @@ def get_description(event):
     return ' '.join(
         part if part[-1] in '.!?' else part + '.' for part in parts)
 
+# Where dances are unless they set their own `location`.  Older dances
+# don't get it: some were elsewhere, and dances.js doesn't say which.
+DEFAULT_LOCATION = "Cambridge Masonic Hall, 1950 Massachusetts Ave, Cambridge, MA 02140"
+DEFAULT_LOCATION_FROM = "2026-12-01"
+
+def get_location(event):
+    if "location" in event:
+        return event["location"]
+    if event["date"] >= DEFAULT_LOCATION_FROM:
+        return DEFAULT_LOCATION
+    return None
+
 def make_uid(title, date):
     unique_string = f"{title}-{'-'.join(str(x) for x in date)}"
     return str(uuid.uuid5(uuid.NAMESPACE_DNS, unique_string))
@@ -162,6 +174,9 @@ def to_ical(events):
         if description:
             e.add('description', description)
         e.add('uid', uid)
+        location = get_location(event)
+        if location:
+            e.add('location', location)
         if 'link' in event:
             link = event['link']
             e.add('url', link if isinstance(link, str) else link[0])
