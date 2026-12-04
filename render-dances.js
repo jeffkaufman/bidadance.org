@@ -181,6 +181,17 @@ function gen_events() {
       event_div.appendChild(time_div);
     }
 
+    if (event.location) {
+      // Dances are at the Masonic Hall unless they say otherwise.
+      var location_div = document.createElement("div");
+      location_div.className = "location";
+      var location_label = document.createElement("strong");
+      location_label.textContent = "At a different location:";
+      location_div.appendChild(location_label);
+      location_div.appendChild(
+        document.createTextNode(" " + event.location));
+      details_div.appendChild(location_div);
+    }
     if (event.schedule || event.notes) {
       var custom_div = document.createElement("div");
       custom_div.className = "custom";
