@@ -109,7 +109,7 @@ is optional:
 * `location`: where the dance is, as an address, if it isn't at the
   Cambridge Masonic Hall.  The page shows it as "At a different
   location:" above the dance's other details, and it goes in the
-  calendar feed's location field, so calendars can show a map.  No need
+  calendar feed's location field, so calendars can show a map.
   to also mention it in `notes`.
 * `link`: a link for the whole event, or a list of links in square
   brackets.
