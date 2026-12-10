@@ -1998,7 +1998,7 @@ e = [
     masks: "optional",
     location: "Christ Church Cambridge, 0 Garden Street, Cambridge, MA 02138",
   },
-    {
+  {
     date: "2026-12-20",
     title: "Family Dance",
     masks: "optional",
@@ -2095,7 +2095,7 @@ e = [
     date: "2027-05-02",
     title: "Klezmer Contra Dance",
     caller: "Will Mentor",
-    band: "Eden Macadam-Somer & co.",
+    band: "Eden MacAdam-Somer & co.",
     masks: "optional",
   },
   {
@@ -2123,5 +2123,3 @@ e = [
     lesson_start: "4pm",
   },
 ];
-  
-   
