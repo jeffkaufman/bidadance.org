@@ -2010,6 +2010,7 @@ e = [
   },
   {
     date: "2026-12-20",
+    caller: "Dereck Kalish",
     band: "Black River Ironworks (Jonah Sidman, Corey Walters, Michael Freeman)",
     masks: "required",
     schedule: [
@@ -2017,5 +2018,108 @@ e = [
       "7:00-7:30 Beginner's Lesson (mask-required)",
       "7:30-10:30 Evening dance (mask-required)",
     ],
+  },
+  {
+    date: "2026-12-27",
+    caller: "Julian Blechner",
+    band: "Missing Lynx (Oliver Scanlon, Alex Fortier)",
+    masks: "required",
+    lesson_start: "4pm",
+  },
+  {
+    date: "2027-01-03",
+    caller: "Annie Kidwell",
+    band: "River Road",
+    masks: "optional",
+  },
+  {
+    date: "2027-01-17",
+    band: "Emily Troll, Eric Boodman, and Dan Faiella",
+    masks: "required",
+  },
+  {
+    date: "2027-01-24",
+    band: "Riptide (Alden Robinson, Glen Loper, Owen Marshall)",
+    masks: "optional",
+    lesson_start: "4pm",
+  },
+  {
+    date: "2027-01-31",
+    band: "The Star Charters (Cecilia Vacanti, Jess Newman, Mark Price)",
+    masks: "optional",
+  },
+  {
+    date: "2027-02-07",
+    band: "Nobody's Business (Hayden Stern, Casey Murray, Helen Kuhar)",
+    masks: "optional",
+  },
+  {
+    date: "2027-02-21",
+    masks: "required",
+  },
+  {
+    date: "2027-02-28",
+    band: "Good Company (Helen Kuhar, Sammy Wetstein, Rohan Weeden)",
+    masks: "required",
+    lesson_start: "4pm",
+  },
+  {
+    date: "2027-03-07",
+    band: "Spintuition (Silas Hamilton, Samuel Foucher, Willy Clemetson)",
+    masks: "optional",
+  },
+  {
+    date: "2027-03-21",
+    masks: "required",
+  },
+  {
+    date: "2027-03-28",
+    masks: "optional",
+    lesson_start: "4pm",
+  },
+  {
+    date: "2027-04-04",
+    masks: "optional",
+  },
+  {
+    date: "2027-04-18",
+    band: "Raven & Goose (Corwin Zekley, Grace Fellows)",
+    masks: "required",
+  },
+  {
+    date: "2027-04-25",
+    masks: "required",
+    lesson_start: "4pm",
+  },
+  {
+    date: "2027-05-02",
+    title: "Klezmer Contra Dance",
+    caller: "Will Mentor",
+    band: "Eden MacAdam-Somer & co.",
+    masks: "optional",
+  },
+  {
+    date: "2027-05-16",
+    masks: "required",
+  },
+  {
+    date: "2027-05-23",
+    masks: "optional",
+    lesson_start: "4pm",
+  },
+  {
+    date: "2027-06-06",
+    band: "Here on the Hill (Rose Powell, Tory Horner, Annie McDougall)",
+    masks: "optional",
+  },
+  {
+    date: "2027-06-20",
+    band: "High Strung",
+    masks: "required",
+  },
+  {
+    date: "2027-06-27",
+    masks: "required",
+    lesson_start: "4pm",
   },
 ];
