@@ -1998,7 +1998,7 @@ e = [
     masks: "optional",
     location: "Christ Church Cambridge, 0 Garden Street, Cambridge, MA 02138",
   },
-  {
+    {
     date: "2026-12-20",
     title: "Family Dance",
     masks: "optional",
@@ -2010,9 +2010,9 @@ e = [
   },
   {
     date: "2026-12-20",
+    caller: "Dereck Kalish",
     band: "Black River Ironworks (Jonah Sidman, Corey Walters, Michael Freeman)",
     masks: "required",
-    caller: "Dereck Kalish",
     schedule: [
       "6:30-7:30 Potluck (mask-optional)",
       "7:00-7:30 Beginner's Lesson (mask-required)",
@@ -2044,13 +2044,41 @@ e = [
     lesson_start: "4pm",
   },
   {
+    date: "2027-01-31",
+    band: "The Star Charters (Cecilia Vacanti, Jess Newman, Mark Price)",
+    masks: "optional",
+  },
+  {
     date: "2027-02-07",
     band: "Nobody's Business (Hayden Stern, Casey Murray, Helen Kuhar)",
     masks: "optional",
   },
   {
+    date: "2027-02-21",
+    masks: "required",
+  },
+  {
+    date: "2027-02-28",
+    band: "Good Company (Helen Kuhar, Sammy Wetstein, Rohan Weeden)",
+    masks: "required",
+    lesson_start: "4pm",
+  },
+  {
     date: "2027-03-07",
     band: "Spintuition (Silas Hamilton, Samuel Foucher, Willy Clemetson)",
+    masks: "optional",
+  },
+  {
+    date: "2027-03-21",
+    masks: "required",
+  },
+  {
+    date: "2027-03-28",
+    masks: "optional",
+    lesson_start: "4pm",
+  },
+  {
+    date: "2027-04-04",
     masks: "optional",
   },
   {
@@ -2059,11 +2087,25 @@ e = [
     masks: "required",
   },
   {
+    date: "2027-04-25",
+    masks: "required",
+    lesson_start: "4pm",
+  },
+  {
     date: "2027-05-02",
     title: "Klezmer Contra Dance",
     caller: "Will Mentor",
     band: "Eden Macadam-Somer & co.",
     masks: "optional",
+  },
+  {
+    date: "2027-05-16",
+    masks: "required",
+  },
+  {
+    date: "2027-05-23",
+    masks: "optional",
+    lesson_start: "4pm",
   },
   {
     date: "2027-06-06",
@@ -2075,4 +2117,11 @@ e = [
     band: "High Strung",
     masks: "required",
   },
-]; 
+  {
+    date: "2027-06-27",
+    masks: "required",
+    lesson_start: "4pm",
+  },
+];
+  
+   
