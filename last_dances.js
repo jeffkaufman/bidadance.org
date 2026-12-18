@@ -2001,6 +2001,8 @@ e = [
   {
     date: "2026-12-20",
     title: "Family Dance",
+    caller: "Jennifer McHone Villalobos",
+    band: "Larry Unger leading an Open Band",
     masks: "optional",
     start: "5:30pm",
     end: "6:30pm",
